@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --bg-main: #1b1d23;
+    --bg-surface: #23262e;
+    --bg-elevated: #2b2f3a;
+    --text-main: #e2e4e9;
+    --text-muted: #7b8090;
+    --accent: #e2b714;
+    --hit: #4ade80;
+    --miss: #f87171;
+  }
+
+  body {
+    font-family: 'Lexend Deca', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    margin: 0;
+    min-height: 100vh;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Custom subtle range slider styling */
+input[type="range"].mc-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].mc-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: #2f3340;
+}
+
+input[type="range"].mc-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #e2b714;
+  border: 2px solid #1b1d23;
+  margin-top: -5px;
+  box-shadow: 0 0 0 2px rgba(226, 183, 20, 0.25);
+  transition: transform 0.12s ease;
+}
+
+input[type="range"].mc-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+/* Smooth OSMD SVG tweaks */
+.osmd-container svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.osmd-cursor-glow {
+  transition: left 60ms linear, top 80ms ease-out;
+}

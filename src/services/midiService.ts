@@ -213,19 +213,22 @@ export class MidiService {
     const d1 = data[1];
     const d2 = data.length > 2 ? data[2] : 0;
 
-    // Normalize MIDIMessageEvent.timeStamp onto performance.now() monotonic scale
+    // Normalize MIDIMessageEvent.timeStamp onto performance.now() monotonic scale.
+    // Tight 35ms tolerance prevents skewed WebMIDI/ALSA clocks from shifting
+    // a current-beat keypress backward onto the previous beat.
     const now = performance.now();
     const rawTs = msg.timeStamp;
     const timestampMs =
-      Number.isFinite(rawTs) && Math.abs(now - rawTs) < 5000 ? rawTs : now;
+      Number.isFinite(rawTs) && Math.abs(now - rawTs) < 35 ? rawTs : now;
 
     if (command === 0x90 && d2 > 0) {
       // Guard against dual-port USB-MIDI duplicates and mechanical key-switch bounce (< 25ms)
+      // using monotonic wall-clock `now` so clamped timestamp transitions remain strict.
       const prevOn = this.lastNoteOnByPitch.get(d1);
-      if (prevOn && timestampMs - prevOn.ts < 25) {
+      if (prevOn && now - prevOn.ts < 25) {
         return;
       }
-      this.lastNoteOnByPitch.set(d1, { ts: timestampMs, inputId });
+      this.lastNoteOnByPitch.set(d1, { ts: now, inputId });
 
       this.emit({
         type: 'noteon',

@@ -29,7 +29,7 @@ export const DEFAULT_APP_SETTINGS: AppSettings = {
   missPenaltyLambdaMs: 300,
   latencyCapTMaxMs: 5000,
   powerMeanP: 2.5,
-  matchWindowMs: 150,
+  matchWindowMs: 175,
   extraNoteGamma: 0.5,
   calibrationOffsetMs: 0,
   synthEnabled: true,

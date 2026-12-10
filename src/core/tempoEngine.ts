@@ -205,6 +205,10 @@ export class TempoModeEngine {
     return this.t0Ms;
   }
 
+  public getMatchWindowMs(): number {
+    return this.baseMatchWindowMs;
+  }
+
   public getEndTimeMs(): number {
     return this.endTimeMs;
   }
@@ -258,8 +262,9 @@ export class TempoModeEngine {
 
   /**
    * Resolve which beat event should host error feedback for an unmatched note.
-   * Keeps the anchor on the active cursor event if the player hit its written pitch
-   * slightly past the beat midpoint (before the cursor has moved to the next note).
+   * Keeps the anchor on an unresolved active cursor event when hitting its written pitch
+   * past the beat midpoint, and never lets an already-resolved previous beat steal
+   * early/unmatched attempts aimed at an upcoming unresolved beat.
    */
   public getErrorAnchorEventIndex(
     midi: number,
@@ -268,18 +273,53 @@ export class TempoModeEngine {
     if (this.events.length === 0) {
       return { eventIndex: 0, isTargetPitch: false, deltaMs: 0 };
     }
+    const isEventResolved = (evIdx: number): boolean => {
+      const evTargets = this.targets.filter((t) => t.eventIndex === evIdx);
+      return evTargets.length > 0 && evTargets.every((t) => t.matched || t.missed);
+    };
+    const getEventWindowMs = (evIdx: number): number => {
+      let maxWin = 0;
+      for (const t of this.targets) {
+        if (t.eventIndex === evIdx && t.effectiveWindowMs > maxWin) {
+          maxWin = t.effectiveWindowMs;
+        }
+      }
+      return maxWin > 0 ? maxWin : this.baseMatchWindowMs;
+    };
+
     const nearestIdx = this.getNearestEventIndex(nowMs);
     const activeIdx = this.getActiveEventIndex(nowMs);
     let chosenIdx = nearestIdx;
+
     if (nearestIdx !== activeIdx) {
-      const activeHasMidi =
-        this.events[activeIdx]?.pitches.includes(midi) ?? false;
+      const activeUnresolvedWithMidi = this.targets.some(
+        (t) =>
+          t.eventIndex === activeIdx &&
+          !t.matched &&
+          !t.missed &&
+          t.midi === midi
+      );
       const nearestHasMidi =
         this.events[nearestIdx]?.pitches.includes(midi) ?? false;
-      if (activeHasMidi && !nearestHasMidi) {
+      if (activeUnresolvedWithMidi && !nearestHasMidi) {
         chosenIdx = activeIdx;
       }
     }
+
+    // If the candidate beat is already completed/expired and we are cleanly past its match window,
+    // attribute forward to the next upcoming unresolved beat (e.g. during half/dotted-half holds or early taps).
+    if (
+      isEventResolved(chosenIdx) &&
+      nowMs > this.getTargetTimestampForEvent(chosenIdx) + getEventWindowMs(chosenIdx)
+    ) {
+      for (let i = chosenIdx + 1; i < this.events.length; i++) {
+        if (!isEventResolved(i) && nowMs <= this.getTargetTimestampForEvent(i)) {
+          chosenIdx = i;
+          break;
+        }
+      }
+    }
+
     const ev = this.events[chosenIdx];
     const isTargetPitch = ev?.pitches.includes(midi) ?? false;
     const targetTimeMs = this.getTargetTimestampForEvent(chosenIdx);

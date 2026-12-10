@@ -162,9 +162,9 @@ export const RunTimelineChart: React.FC<RunChartProps> = ({
 
   // Tempo Mode: Timing error Δt chart (-matchWindowMs .. +matchWindowMs)
   const isTraining = run.trainingMode === true;
-  const deadzone = isTraining ? 55 : 35;
+  const deadzone = isTraining ? 75 : 50;
   const lim = isTraining
-    ? Math.max(195, matchWindowMs)
+    ? Math.max(235, matchWindowMs)
     : Math.max(150, matchWindowMs);
   const yForDelta = (dt: number) => {
     const clamped = Math.max(-lim, Math.min(lim, dt));

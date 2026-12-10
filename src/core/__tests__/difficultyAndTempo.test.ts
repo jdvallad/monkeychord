@@ -11,25 +11,27 @@ import { scoreTimingDelta, TempoModeEngine } from '../tempoEngine';
 import { OnsetEvent, ParsedScore } from '../types';
 
 function makeEvent(overrides: Partial<OnsetEvent> & { index: number }): OnsetEvent {
+  const pitches = overrides.pitches ?? [60];
+  const notes =
+    overrides.notes ??
+    pitches.map((midi) => ({
+      midi,
+      pitchName: String(midi),
+      step: 'C',
+      alter: 0,
+      octave: Math.floor(midi / 12) - 1,
+      staff: (midi < 60 ? 2 : 1) as 1 | 2,
+      voice: '1',
+      hasInlineAccidental: false,
+    }));
   return {
     measureIndex: 0,
     measureNumber: 1,
     beatPos: overrides.index,
     durationBeats: 1,
-    notes: [
-      {
-        midi: 60,
-        pitchName: 'C4',
-        step: 'C',
-        alter: 0,
-        octave: 4,
-        staff: 1,
-        voice: '1',
-        hasInlineAccidental: false,
-      },
-    ],
-    pitches: [60],
-    N: 1,
+    notes,
+    pitches,
+    N: pitches.length,
     bothHands: 0,
     A: 0,
     leap: 0,
@@ -416,5 +418,69 @@ describe('Tempo Mode Engine & Scoring', () => {
     expect(earlyWrong.eventIndex).toBe(1);
     expect(earlyWrong.isTargetPitch).toBe(false);
     expect(earlyWrong.deltaMs).toBe(-50);
+  });
+
+  it('does not pull early mistakes onto an already-resolved previous beat', () => {
+    const events: OnsetEvent[] = [
+      makeEvent({ index: 0, beatPos: 0, durationBeats: 1, pitches: [60] }), // C4 at t=1000
+      makeEvent({ index: 1, beatPos: 1, durationBeats: 1, pitches: [64] }), // E4 at t=2000
+      makeEvent({ index: 2, beatPos: 2, durationBeats: 1, pitches: [67] }), // G4 at t=3000
+    ];
+    const engine = new TempoModeEngine({
+      events,
+      bpm: 60,
+      t0Ms: 1000,
+      totalBeats: 3,
+      matchWindowMs: 195,
+      deadzoneMs: 55,
+    });
+
+    // Player hits beat 0 (C4) cleanly on the beat -> beat 0 is now matched.
+    const hit0 = engine.handleNoteOn(60, 1002);
+    expect(hit0.kind).toBe('hit');
+    expect(hit0.eventIndex).toBe(0);
+
+    // Next, player mistaps C4 early while aiming for beat 1 (t=1550ms, nearestIdx=1, activeIdx=0).
+    // Because beat 0 is already resolved, error anchor must stay on beat 1 (eventIndex=1), not pull back to beat 0.
+    const earlyMistakeTowardBeat1 = engine.getErrorAnchorEventIndex(60, 1550);
+    expect(earlyMistakeTowardBeat1.eventIndex).toBe(1);
+    expect(earlyMistakeTowardBeat1.isTargetPitch).toBe(false);
+    expect(earlyMistakeTowardBeat1.deltaMs).toBe(-450);
+
+    // Same if beat 1 expires (missed) via tick(2500) and player strikes E4 (64) at t=2550ms aiming toward beat 2:
+    // already-missed beat 1 must not steal attribution from nearest beat 2.
+    engine.tick(2500);
+    const earlyMistakeTowardBeat2 = engine.getErrorAnchorEventIndex(64, 2550);
+    expect(earlyMistakeTowardBeat2.eventIndex).toBe(2);
+    expect(earlyMistakeTowardBeat2.isTargetPitch).toBe(false);
+    expect(earlyMistakeTowardBeat2.deltaMs).toBe(-450);
+  });
+
+  it('attributes taps past an already-matched beat window forward to the next upcoming beat (even inside half-note gaps)', () => {
+    const events: OnsetEvent[] = [
+      makeEvent({ index: 0, beatPos: 0, durationBeats: 2, pitches: [60] }), // Half note C4 at t=1000
+      makeEvent({ index: 1, beatPos: 2, durationBeats: 1, pitches: [64] }), // Quarter note E4 at t=3000
+    ];
+    const engine = new TempoModeEngine({
+      events,
+      bpm: 60,
+      t0Ms: 1000,
+      totalBeats: 3,
+      matchWindowMs: 195,
+      deadzoneMs: 55,
+    });
+
+    // Beat 0 matched cleanly
+    expect(engine.handleNoteOn(60, 1002).kind).toBe('hit');
+
+    // Immediate double-tap inside beat 0's own window (t=1100ms) stays anchored on beat 0
+    const bounceTap = engine.getErrorAnchorEventIndex(60, 1100);
+    expect(bounceTap.eventIndex).toBe(0);
+
+    // Tap at beat 1 pulse (t=1800ms, closer in time to beat 0 than beat 1 at 3000ms,
+    // but past beat 0's match window [805..1195]) -> must anchor forward to beat 1, not beat 0.
+    const earlyTowardNext = engine.getErrorAnchorEventIndex(60, 1800);
+    expect(earlyTowardNext.eventIndex).toBe(1);
+    expect(earlyTowardNext.deltaMs).toBe(-1200);
   });
 });

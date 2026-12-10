@@ -494,6 +494,12 @@ describe('Monkeychord WebUI Integration', () => {
       expect(container.querySelector('main')?.className).toContain('justify-center');
       expect(container.querySelector('[aria-label="Scrollable sheet music viewport"]')).toBeTruthy();
       expect(container.textContent).toContain('Live Keyboard');
+      // Dedicated fixed-height (h-7) timing strip sits outside the HUD button row in Flow/Rhythm Zen view
+      expect(container.textContent).toContain('Press Start or Space');
+      const statusStrip = Array.from(container.querySelectorAll('div')).find(
+        (el) => el.className.includes('h-7') && el.textContent?.includes('Press Start or Space')
+      );
+      expect(statusStrip).toBeTruthy();
 
       const exitZenBtn = Array.from(container.querySelectorAll('button')).find(
         (b) => b.textContent?.trim() === 'Exit Zen'

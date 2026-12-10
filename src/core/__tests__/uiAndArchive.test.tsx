@@ -306,7 +306,7 @@ describe('MXL Archive & React WebUI Smoke Tests', () => {
     container.remove();
   }, 15000);
 
-  it('displays ±55ms/±195ms window on Training Mode RunTimelineChart vs ±35ms/±150ms in Free Play', async () => {
+  it('displays ±75ms/±235ms window on Training Mode RunTimelineChart vs ±50ms/±150ms in Free Play', async () => {
     const baseRun: TempoRunSummary = {
       id: 1,
       timestamp: Date.now(),
@@ -347,12 +347,12 @@ describe('MXL Archive & React WebUI Smoke Tests', () => {
     await act(async () => {
       root.render(<RunTimelineChart run={baseRun} matchWindowMs={150} />);
     });
-    expect(container.textContent).toContain('±55ms deadzone · ±195ms window');
+    expect(container.textContent).toContain('±75ms deadzone · ±235ms window');
 
     await act(async () => {
       root.render(<RunTimelineChart run={{ ...baseRun, trainingMode: false }} matchWindowMs={150} />);
     });
-    expect(container.textContent).toContain('±35ms deadzone · ±150ms window');
+    expect(container.textContent).toContain('±50ms deadzone · ±150ms window');
 
     await act(async () => {
       root.unmount();

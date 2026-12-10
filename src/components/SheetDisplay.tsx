@@ -1717,8 +1717,8 @@ const SheetDisplayInner = forwardRef<SheetDisplayHandle, SheetDisplayProps>(
         } px-3 py-2.5 sm:px-6 sm:py-3.5 overflow-x-auto`}
       >
         {!renderError && (
-          <div className="mb-1 flex min-h-[22px] flex-wrap items-center justify-between gap-2 text-[11px] font-mono">
-            <div className="flex flex-wrap items-center gap-1.5">
+          <div className="mb-1 flex h-6 flex-nowrap items-center justify-between gap-2 overflow-hidden whitespace-nowrap text-[11px] font-mono">
+            <div className="flex shrink-0 items-center gap-1.5">
               <button
                 type="button"
                 onClick={() => {
@@ -1801,14 +1801,14 @@ const SheetDisplayInner = forwardRef<SheetDisplayHandle, SheetDisplayProps>(
                 </span>
               )}
             </div>
-            <div className="flex flex-wrap items-center justify-end gap-1.5">
+            <div className="flex min-w-0 flex-nowrap items-center justify-end gap-1.5 overflow-hidden">
               {spelledFeedback.length > 0 && (
                 <>
-                  <span className="text-[#7b8090]">Played:</span>
-                  {spelledFeedback.map((f, idx) => (
+                  <span className="shrink-0 text-[#7b8090]">Played:</span>
+                  {spelledFeedback.slice(-3).map((f, idx) => (
                     <span
                       key={`${f.midi}-${idx}`}
-                      className={`rounded-md px-2 py-0.5 font-semibold border ${
+                      className={`shrink-0 rounded-md px-2 py-0.5 font-semibold border ${
                         f.status === 'hit'
                           ? 'border-emerald-500/40 bg-emerald-500/15 text-emerald-300'
                           : 'border-red-500/40 bg-red-500/15 text-red-300'

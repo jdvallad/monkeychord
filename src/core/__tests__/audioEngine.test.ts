@@ -344,6 +344,27 @@ describe('AudioEngine quality, sampler & scheduling', () => {
       const lastCall = synthTriggerMock.mock.calls.at(-1);
       expect(lastCall?.[0]).toBe('G5');
       expect(lastCall?.[2]).toBeCloseTo(10.03, 3);
+
+      // Locked run converter keeps consecutive beat clicks strictly sample-locked (1.000s apart)
+      // despite 25ms AudioContext.currentTime quantum stepping
+      let nowMs = 1000;
+      perfSpy.mockImplementation(() => nowMs);
+      const conv = audioEngine.createPerfToAudioConverter();
+      nowMs = 1980;
+      mockRawAudioContext.currentTime = 10.905; // 25ms behind ideal 10.930 (< 50ms glitch threshold)
+      audioEngine.scheduleClickAtPerfMs(2000, true, conv);
+      expect(synthTriggerMock.mock.calls.at(-1)?.[2]).toBeCloseTo(10.95, 4);
+
+      nowMs = 2980;
+      mockRawAudioContext.currentTime = 11.945; // +15ms ahead -> still stays sample-locked!
+      audioEngine.scheduleClickAtPerfMs(3000, false, conv);
+      expect(synthTriggerMock.mock.calls.at(-1)?.[2]).toBeCloseTo(11.95, 4);
+
+      // Even a 120ms audio-clock quantum lag (< 350ms suspend threshold) must NOT shift future beats
+      nowMs = 3980;
+      mockRawAudioContext.currentTime = 12.81; // 120ms behind expected 12.93s (< 350ms)
+      audioEngine.scheduleClickAtPerfMs(4000, true, conv);
+      expect(synthTriggerMock.mock.calls.at(-1)?.[2]).toBeCloseTo(12.95, 4);
     } finally {
       perfSpy.mockRestore();
       mockRawAudioContext = null;

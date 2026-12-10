@@ -284,6 +284,7 @@ export function App() {
   const tempoEngineRef = useRef<TempoModeEngine | null>(null);
   const tempoRafRef = useRef<number | null>(null);
   const metroIntervalRef = useRef<number | null>(null);
+  const tempoRunSeqRef = useRef<number>(0);
   const previewRafRef = useRef<number | null>(null);
   const previewIntervalRef = useRef<number | null>(null);
   const lastFifthsRef = useRef<number | undefined>(undefined);
@@ -611,6 +612,7 @@ export function App() {
 
   // Stop any running Tempo timers cleanly
   const stopTempoLoop = useCallback(() => {
+    tempoRunSeqRef.current += 1;
     if (tempoRafRef.current !== null) {
       cancelAnimationFrame(tempoRafRef.current);
       tempoRafRef.current = null;
@@ -1541,6 +1543,7 @@ export function App() {
     setAutoStartCountdownSec(null);
     stopPreview(false);
     stopTempoLoop();
+    const runSeq = ++tempoRunSeqRef.current;
     setCompletedRun(null);
     clearAllErrorIndicators();
     sheetRef.current?.resetAllColors();
@@ -1554,6 +1557,8 @@ export function App() {
     }
 
     await audioEngine.ensureStarted();
+    if (tempoRunSeqRef.current !== runSeq) return;
+    const perfToAudio = audioEngine.createPerfToAudioConverter();
 
     const bpm = solvedTempoRef.current.bpm;
     const msPerBeat = 60000 / bpm;
@@ -1563,7 +1568,7 @@ export function App() {
     const beatStepQuarter = firstM ? 4 / firstM.beatType : 1;
     const countInMs = countInBeatLen * beatStepQuarter * msPerBeat;
 
-    const startPerf = performance.now() + 80;
+    const startPerf = performance.now() + 120;
     const t0 = startPerf + countInMs;
 
     const isTraining = practiceModeRef.current === 'training';
@@ -1573,9 +1578,9 @@ export function App() {
       t0Ms: t0,
       totalBeats: score.totalBeats,
       matchWindowMs: isTraining
-        ? Math.max(settingsRef.current.matchWindowMs, 195)
+        ? Math.max(settingsRef.current.matchWindowMs, 235)
         : settingsRef.current.matchWindowMs,
-      deadzoneMs: isTraining ? 55 : 35,
+      deadzoneMs: isTraining ? 75 : 50,
       extraNoteGamma: settingsRef.current.extraNoteGamma,
       calibrationOffsetMs: settingsRef.current.calibrationOffsetMs,
       cadenceMode: Boolean(score.isCadence),
@@ -1583,11 +1588,11 @@ export function App() {
     tempoEngineRef.current = engine;
     setTempoPhase('countin');
 
-    // Lookahead scheduler for count-in & measure beat metronome clicks
+    // Lookahead scheduler anchored to a single sample-locked AudioContext clock converter
     const scheduledBeatKeys = new Set<number>();
     const scheduleClicks = () => {
       const now = performance.now();
-      const lookaheadEnd = now + 180;
+      const lookaheadEnd = now + 220;
 
       // Count-in clicks (beats -countInBeatLen .. -1)
       for (let b = 0; b < countInBeatLen; b++) {
@@ -1599,7 +1604,7 @@ export function App() {
           !scheduledBeatKeys.has(key)
         ) {
           scheduledBeatKeys.add(key);
-          audioEngine.scheduleClickAtPerfMs(clickTime, b === 0);
+          audioEngine.scheduleClickAtPerfMs(clickTime, b === 0, perfToAudio);
         }
       }
 
@@ -1617,7 +1622,7 @@ export function App() {
               !scheduledBeatKeys.has(key)
             ) {
               scheduledBeatKeys.add(key);
-              audioEngine.scheduleClickAtPerfMs(clickTime, b === 0);
+              audioEngine.scheduleClickAtPerfMs(clickTime, b === 0, perfToAudio);
             }
           }
         }
@@ -1893,7 +1898,7 @@ export function App() {
       if (!tempoEngine || tempoPhaseRef.current === 'idle') return;
       if (
         tempoPhaseRef.current === 'countin' &&
-        timestampMs < tempoEngine.getT0Ms() - settingsRef.current.matchWindowMs - 25
+        timestampMs < tempoEngine.getT0Ms() - tempoEngine.getMatchWindowMs() - 25
       ) {
         return;
       }
@@ -1931,14 +1936,15 @@ export function App() {
           extras: prev.extras + 1,
         }));
         const noteLabel = Midi.midiToNoteName(midi, { sharps: true }) || String(midi);
+        const signedDelta = `${anchor.deltaMs >= 0 ? '+' : ''}${anchor.deltaMs}ms`;
         setLiveTempoFeedback(
           anchor.isTargetPitch
             ? {
-                text: `TIMING ${noteLabel} (${anchor.deltaMs >= 0 ? '+' : ''}${anchor.deltaMs}ms)`,
+                text: `TIMING ${noteLabel} (#${anchor.eventIndex + 1} ${signedDelta})`,
                 tone: 'warn',
               }
             : {
-                text: `EXTRA ${noteLabel}`,
+                text: `EXTRA ${noteLabel} (#${anchor.eventIndex + 1} ${signedDelta})`,
                 tone: 'miss',
               }
         );
@@ -4123,7 +4129,7 @@ export function App() {
                   )}
                 </button>
 
-                <span className="text-[#9ba1b0]">
+                <span className="tabular-nums shrink-0 text-[#9ba1b0]">
                   event{' '}
                   <strong className="text-[#e2e4e9]">
                     {Math.min(currentEventIdx + 1, activeScore.events.length)}
@@ -4159,25 +4165,7 @@ export function App() {
                   </>
                 ) : (
                   <>
-                    {tempoPhase === 'countin' && countInBeatDisplay !== null && (
-                      <span className="rounded-lg bg-[#e2b714] px-2.5 py-0.5 font-bold text-[#181a20] animate-pulse">
-                        COUNT-IN: {countInBeatDisplay}
-                      </span>
-                    )}
-                    {tempoPhase === 'playing' && liveTempoFeedback && (
-                      <span
-                        className={`rounded-md px-2 py-0.5 font-bold ${
-                          liveTempoFeedback.tone === 'hit'
-                            ? 'bg-emerald-500/20 text-emerald-300'
-                            : liveTempoFeedback.tone === 'warn'
-                              ? 'bg-amber-500/20 text-amber-300'
-                              : 'bg-red-500/20 text-red-300'
-                        }`}
-                      >
-                        {liveTempoFeedback.text}
-                      </span>
-                    )}
-                    <span className="text-[#7b8090]">
+                    <span className="tabular-nums shrink-0 text-[#7b8090]">
                       hits <strong className="text-[#4ade80]">{tempoStatsLive.hits}</strong> ·
                       extra <strong className="text-[#f87171]">{tempoStatsLive.extras}</strong>
                     </span>
@@ -4258,6 +4246,42 @@ export function App() {
                 {renderExitZenButton()}
               </div>
             </div>
+
+            {/* Dedicated fixed-height live timing strip so feedback badges never wrap or bounce the Zen HUD */}
+            {!solvedTempo.isWaitMode && (
+              <div className="flex h-7 items-center justify-between gap-2 overflow-hidden rounded-lg border border-[#282c37] bg-[#1a1d24] px-3 text-xs font-mono whitespace-nowrap">
+                <span className="text-[11px] text-[#7b8090] truncate">
+                  {tempoPhase === 'countin'
+                    ? 'Count-in — prepare Beat 1'
+                    : tempoPhase === 'playing'
+                      ? `Flow lock · ${solvedTempo.bpm} BPM`
+                      : `Ready · ${solvedTempo.bpm} BPM`}
+                </span>
+                <div className="flex shrink-0 items-center justify-end">
+                  {tempoPhase === 'countin' && countInBeatDisplay !== null ? (
+                    <span className="rounded bg-[#e2b714] px-2.5 py-0.5 font-bold text-[#181a20] animate-pulse">
+                      COUNT-IN: {countInBeatDisplay}
+                    </span>
+                  ) : tempoPhase === 'playing' && liveTempoFeedback ? (
+                    <span
+                      className={`rounded px-2 py-0.5 font-bold tabular-nums ${
+                        liveTempoFeedback.tone === 'hit'
+                          ? 'bg-emerald-500/20 text-emerald-300'
+                          : liveTempoFeedback.tone === 'warn'
+                            ? 'bg-amber-500/20 text-amber-300'
+                            : 'bg-red-500/20 text-red-300'
+                      }`}
+                    >
+                      {liveTempoFeedback.text}
+                    </span>
+                  ) : (
+                    <span className="text-[11px] text-[#555a66]">
+                      {tempoPhase === 'playing' ? 'On beat…' : 'Press Start or Space'}
+                    </span>
+                  )}
+                </div>
+              </div>
+            )}
 
             {midiAudioHint && audioState !== 'running' && settings.synthEnabled && (
               <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[#e2b714]/40 bg-[#e2b714]/10 px-3.5 py-2 text-xs text-[#f6dc76]">

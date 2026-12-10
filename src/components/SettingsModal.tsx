@@ -256,7 +256,7 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
                   className="mc-slider mt-2 w-full"
                 />
                 <span className="mt-1 block text-[10px] text-[#6b7280]">
-                  ±35ms deadzone in Flow &amp; Rhythm (±55ms &amp; ≥195ms window in Training); decays to 0.25 at window edge
+                  ±50ms deadzone in Flow &amp; Rhythm (±75ms &amp; ≥235ms window in Training); decays to 0.25 at window edge
                 </span>
               </label>
 

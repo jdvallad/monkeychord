@@ -1,11 +1,11 @@
 {
   "app": "monkeychord",
   "version": 1,
-  "exportedAt": "2026-12-09T18:00:00.468Z",
+  "exportedAt": "2026-12-10T17:37:01.632Z",
   "practiceStats": {
-    "totalPracticeMs": 3952904,
-    "testsStarted": 136,
-    "testsFinished": 104
+    "totalPracticeMs": 4368904,
+    "testsStarted": 151,
+    "testsFinished": 117
   },
   "runs": [
     {
@@ -41755,6 +41755,4213 @@
         }
       ],
       "id": 139
+    },
+    {
+      "timestamp": 1796883642496,
+      "mode": "tempo",
+      "sourceKind": "words",
+      "sourceTitle": "Words · Notes in C Major",
+      "keyName": "C Major",
+      "pattern": "notes",
+      "staff": "treble",
+      "range": "5key",
+      "keyPool": "locked",
+      "hintsUsed": false,
+      "trainingMode": true,
+      "roadmapStepId": "p1-l3-homerow-tempo",
+      "bpm": 60,
+      "nativeBpm": 100,
+      "wBeat": 1,
+      "wTargetBefore": 0,
+      "wTargetAfter": 0,
+      "scoreRun": 0.10008455864231877,
+      "pitchAccuracy": 0.21875,
+      "rhythmAccuracy": 0.6155312058018947,
+      "holdAccuracy": 0.7232967032967033,
+      "shortReleasesCount": 3,
+      "meanDeltaMs": -6.514285714498588,
+      "jitterMs": 84.1617393316366,
+      "medianLatencyMs": 0,
+      "npm": 13.125,
+      "eps": 1,
+      "totalNotes": 32,
+      "matchedNotes": 7,
+      "missedNotes": 25,
+      "extraNotes": 43,
+      "adaptiveAction": "manual",
+      "eventDetails": [
+        {
+          "eventIndex": 0,
+          "beatPos": 0,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 0.09999999962747097,
+          "score": 0.9978461538461538,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 1,
+          "beatPos": 1,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 2,
+          "beatPos": 2,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 3,
+          "beatPos": 3,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -120,
+          "score": 0.6145837912087911,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 4,
+          "beatPos": 4,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -134,
+          "score": 0.5441751373626373,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 5,
+          "beatPos": 5,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 6,
+          "beatPos": 6,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 7,
+          "beatPos": 7,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 8,
+          "beatPos": 8,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 41,
+          "score": 0.8944615384615384,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 9,
+          "beatPos": 9,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 43.09999999962747,
+          "score": 0.8777692307692307,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 10,
+          "beatPos": 10,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 11,
+          "beatPos": 11,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 12,
+          "beatPos": 12,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 13,
+          "beatPos": 13,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 14,
+          "beatPos": 14,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": 6.099999999627471,
+          "score": 0.9558461538461538,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 15,
+          "beatPos": 15,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 16,
+          "beatPos": 16,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 17,
+          "beatPos": 17,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 18,
+          "beatPos": 18,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 19,
+          "beatPos": 19,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 20,
+          "beatPos": 20,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 21,
+          "beatPos": 21,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 22,
+          "beatPos": 22,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 23,
+          "beatPos": 23,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 24,
+          "beatPos": 24,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 25,
+          "beatPos": 25,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 26,
+          "beatPos": 26,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 118.09999999962747,
+          "score": 0.4698418818695484,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 27,
+          "beatPos": 27,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 28,
+          "beatPos": 28,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 29,
+          "beatPos": 29,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 30,
+          "beatPos": 30,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 31,
+          "beatPos": 31,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        }
+      ],
+      "id": 140
+    },
+    {
+      "timestamp": 1796884529097,
+      "mode": "tempo",
+      "sourceKind": "words",
+      "sourceTitle": "Words · Notes in C Major",
+      "keyName": "C Major",
+      "pattern": "notes",
+      "staff": "treble",
+      "range": "5key",
+      "keyPool": "locked",
+      "hintsUsed": false,
+      "trainingMode": true,
+      "roadmapStepId": "p1-l3-homerow-tempo",
+      "bpm": 60,
+      "nativeBpm": 100,
+      "wBeat": 1,
+      "wTargetBefore": 0,
+      "wTargetAfter": 0,
+      "scoreRun": 0.09487887186944094,
+      "pitchAccuracy": 0.15625,
+      "rhythmAccuracy": 0.6438420945765344,
+      "holdAccuracy": 0.7126153846153847,
+      "shortReleasesCount": 2,
+      "meanDeltaMs": 34.139999999850986,
+      "jitterMs": 85.05571350584677,
+      "medianLatencyMs": 0,
+      "npm": 9.375,
+      "eps": 1,
+      "totalNotes": 32,
+      "matchedNotes": 5,
+      "missedNotes": 27,
+      "extraNotes": 22,
+      "adaptiveAction": "manual",
+      "eventDetails": [
+        {
+          "eventIndex": 0,
+          "beatPos": 0,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 10.5,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 1,
+          "beatPos": 1,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 2,
+          "beatPos": 2,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -32.5,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 3,
+          "beatPos": 3,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -46.40000000037253,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 4,
+          "beatPos": 4,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 5,
+          "beatPos": 5,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 6,
+          "beatPos": 6,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 7,
+          "beatPos": 7,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 8,
+          "beatPos": 8,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 9,
+          "beatPos": 9,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 10,
+          "beatPos": 10,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 11,
+          "beatPos": 11,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 12,
+          "beatPos": 12,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 13,
+          "beatPos": 13,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 14,
+          "beatPos": 14,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 15,
+          "beatPos": 15,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 16,
+          "beatPos": 16,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 17,
+          "beatPos": 17,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 18,
+          "beatPos": 18,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 19,
+          "beatPos": 19,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 20,
+          "beatPos": 20,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 21,
+          "beatPos": 21,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 190.59999999962747,
+          "score": 0.35279149038596014,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 22,
+          "beatPos": 22,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 48.5,
+          "score": 0.7270000000000001,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 23,
+          "beatPos": 23,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 24,
+          "beatPos": 24,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 25,
+          "beatPos": 25,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 26,
+          "beatPos": 26,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 27,
+          "beatPos": 27,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 28,
+          "beatPos": 28,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 29,
+          "beatPos": 29,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 30,
+          "beatPos": 30,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 31,
+          "beatPos": 31,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        }
+      ],
+      "id": 141
+    },
+    {
+      "timestamp": 1796884574847,
+      "mode": "tempo",
+      "sourceKind": "words",
+      "sourceTitle": "Cadence · Pulse & Holds",
+      "keyName": "Rhythm Pulse",
+      "pattern": "cadence",
+      "staff": "treble",
+      "range": "5key",
+      "keyPool": "locked",
+      "hintsUsed": false,
+      "trainingMode": true,
+      "bpm": 60,
+      "nativeBpm": 100,
+      "wBeat": 0.7167045248492803,
+      "wTargetBefore": 0,
+      "wTargetAfter": 0,
+      "scoreRun": 0.653350664459183,
+      "pitchAccuracy": 0.9545454545454546,
+      "rhythmAccuracy": 0.653350664459183,
+      "holdAccuracy": 0.6409615384615384,
+      "shortReleasesCount": 13,
+      "meanDeltaMs": -7.223809523818393,
+      "jitterMs": 79.51338254999663,
+      "medianLatencyMs": 0,
+      "npm": 39.375,
+      "eps": 0.6875,
+      "totalNotes": 22,
+      "matchedNotes": 21,
+      "missedNotes": 1,
+      "extraNotes": 9,
+      "adaptiveAction": "manual",
+      "eventDetails": [
+        {
+          "eventIndex": 0,
+          "beatPos": 0,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -69.70000000018626,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 1,
+          "beatPos": 3,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 129.20000000018626,
+          "score": 0.6057586298069833,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 2,
+          "beatPos": 4,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 60.299999999813735,
+          "score": 0.8643076923076923,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 3,
+          "beatPos": 5,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 73.29999999981374,
+          "score": 0.8406153846153847,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 4,
+          "beatPos": 6,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 9.200000000186265,
+          "score": 0.9197692307692308,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 5,
+          "beatPos": 8,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 6,
+          "beatPos": 10,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -47.700000000186265,
+          "score": 0.8621538461538462,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 7,
+          "beatPos": 11,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -74.79999999981374,
+          "score": 0.8583846153846154,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 8,
+          "beatPos": 12,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -47.799999999813735,
+          "score": 0.8126153846153846,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 9,
+          "beatPos": 14,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -40.799999999813735,
+          "score": 0.7447692307692308,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 10,
+          "beatPos": 16,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -23.799999999813735,
+          "score": 0.9170769230769231,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 11,
+          "beatPos": 17,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 16.299999999813735,
+          "score": 0.9348461538461539,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 12,
+          "beatPos": 18,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -8.700000000186265,
+          "score": 0.8096538461538462,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 13,
+          "beatPos": 20,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 37.200000000186265,
+          "score": 0.9499230769230769,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 14,
+          "beatPos": 22,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 23.299999999813735,
+          "score": 0.7996923076923077,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 15,
+          "beatPos": 24,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 89.20000000018626,
+          "score": 0.8675942548068807,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 16,
+          "beatPos": 25,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 116.20000000018626,
+          "score": 0.7026019230761628,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 17,
+          "beatPos": 26,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 62.299999999813735,
+          "score": 0.8443846153846154,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 18,
+          "beatPos": 27,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -69.79999999981374,
+          "score": 0.9127692307692308,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 19,
+          "beatPos": 28,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -80.70000000018626,
+          "score": 0.8763274639415215,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 20,
+          "beatPos": 29,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -99.70000000018626,
+          "score": 0.7985175480761346,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 21,
+          "beatPos": 30,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -204.70000000018626,
+          "score": 0.392031249999127,
+          "missedCount": 0
+        }
+      ],
+      "id": 142
+    },
+    {
+      "timestamp": 1796884616353,
+      "mode": "tempo",
+      "sourceKind": "words",
+      "sourceTitle": "Cadence · Pulse & Holds",
+      "keyName": "Rhythm Pulse",
+      "pattern": "cadence",
+      "staff": "treble",
+      "range": "5key",
+      "keyPool": "locked",
+      "hintsUsed": false,
+      "trainingMode": true,
+      "bpm": 60,
+      "nativeBpm": 100,
+      "wBeat": 0.5783417463319428,
+      "wTargetBefore": 0,
+      "wTargetAfter": 0,
+      "scoreRun": 0.5731059296506861,
+      "pitchAccuracy": 0.8888888888888888,
+      "rhythmAccuracy": 0.5731059296506861,
+      "holdAccuracy": 0.6785096153846155,
+      "shortReleasesCount": 7,
+      "meanDeltaMs": 16.906250000116415,
+      "jitterMs": 47.193384980699996,
+      "medianLatencyMs": 0,
+      "npm": 30,
+      "eps": 0.5625,
+      "totalNotes": 18,
+      "matchedNotes": 16,
+      "missedNotes": 2,
+      "extraNotes": 13,
+      "adaptiveAction": "manual",
+      "eventDetails": [
+        {
+          "eventIndex": 0,
+          "beatPos": 0,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -7.7000000001862645,
+          "score": 0.9213846153846154,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 1,
+          "beatPos": 2,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -84.79999999981374,
+          "score": 0.9278624759623876,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 2,
+          "beatPos": 3,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -54.799999999813735,
+          "score": 0.9811538461538462,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 3,
+          "beatPos": 4,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -27.799999999813735,
+          "score": 0.8096538461538462,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 4,
+          "beatPos": 6,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -26.799999999813735,
+          "score": 0.7789615384615385,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 5,
+          "beatPos": 8,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 6,
+          "beatPos": 10,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -1.7999999998137355,
+          "score": 0.9617692307692307,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 7,
+          "beatPos": 11,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 37.200000000186265,
+          "score": 0.928923076923077,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 8,
+          "beatPos": 12,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 29.200000000186265,
+          "score": 0.9106153846153846,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 9,
+          "beatPos": 13,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 41.299999999813735,
+          "score": 0.9176153846153846,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 10,
+          "beatPos": 16,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 81.20000000018626,
+          "score": 0.7871689062492921,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 11,
+          "beatPos": 18,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 40.200000000186265,
+          "score": 0.8201538461538462,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 12,
+          "beatPos": 20,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 101.20000000018626,
+          "score": 0.6451151762814092,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 13,
+          "beatPos": 23,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 47.200000000186265,
+          "score": 0.9547692307692308,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 14,
+          "beatPos": 24,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 48.200000000186265,
+          "score": 0.9601538461538461,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 15,
+          "beatPos": 25,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 37.299999999813735,
+          "score": 0.9617692307692307,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 16,
+          "beatPos": 28,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 11.200000000186265,
+          "score": 0.774025641025641,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 17,
+          "beatPos": 31,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        }
+      ],
+      "id": 143
+    },
+    {
+      "timestamp": 1796884853540,
+      "mode": "tempo",
+      "sourceKind": "words",
+      "sourceTitle": "Cadence · Pulse & Holds",
+      "keyName": "Rhythm Pulse",
+      "pattern": "cadence",
+      "staff": "treble",
+      "range": "5key",
+      "keyPool": "locked",
+      "hintsUsed": false,
+      "trainingMode": true,
+      "bpm": 60,
+      "nativeBpm": 100,
+      "wBeat": 0.7045582776509565,
+      "wTargetBefore": 0,
+      "wTargetAfter": 0,
+      "scoreRun": 0.7530204727563905,
+      "pitchAccuracy": 1,
+      "rhythmAccuracy": 0.7530204727563905,
+      "holdAccuracy": 0.7746153846153846,
+      "shortReleasesCount": 6,
+      "meanDeltaMs": 33.94761904759244,
+      "jitterMs": 45.738299248520555,
+      "medianLatencyMs": 0,
+      "npm": 39.375,
+      "eps": 0.65625,
+      "totalNotes": 21,
+      "matchedNotes": 21,
+      "missedNotes": 0,
+      "extraNotes": 9,
+      "adaptiveAction": "manual",
+      "eventDetails": [
+        {
+          "eventIndex": 0,
+          "beatPos": 0,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -55.200000000186265,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 1,
+          "beatPos": 2,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -43.200000000186265,
+          "score": 0.9946153846153847,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 2,
+          "beatPos": 3,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 87.79999999981374,
+          "score": 0.8909030769239044,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 3,
+          "beatPos": 4,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 79.70000000018626,
+          "score": 0.7768081009608448,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 4,
+          "beatPos": 6,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 65.70000000018626,
+          "score": 0.7797692307692308,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 5,
+          "beatPos": 8,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 50.700000000186265,
+          "score": 0.9057692307692308,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 6,
+          "beatPos": 9,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 44.700000000186265,
+          "score": 0.9429230769230769,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 7,
+          "beatPos": 10,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 49.799999999813735,
+          "score": 0.7926923076923077,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 8,
+          "beatPos": 12,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 90.79999999981374,
+          "score": 0.8616204567315817,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 9,
+          "beatPos": 13,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 67.79999999981374,
+          "score": 0.9784615384615385,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 10,
+          "beatPos": 14,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 82.70000000018626,
+          "score": 0.9005850240376457,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 11,
+          "beatPos": 15,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 29.700000000186265,
+          "score": 0.9644615384615385,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 12,
+          "beatPos": 16,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 87.70000000018626,
+          "score": 0.6837207812493653,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 13,
+          "beatPos": 20,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 57.799999999813735,
+          "score": 0.9865384615384616,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 14,
+          "beatPos": 22,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 38.700000000186265,
+          "score": 0.7948461538461539,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 15,
+          "beatPos": 24,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -11.200000000186265,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 16,
+          "beatPos": 26,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -45.200000000186265,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 17,
+          "beatPos": 27,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -30.200000000186265,
+          "score": 0.9870769230769231,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 18,
+          "beatPos": 28,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 33.799999999813735,
+          "score": 0.9725384615384616,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 19,
+          "beatPos": 30,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 12.700000000186265,
+          "score": 0.9886923076923078,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 20,
+          "beatPos": 31,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 17.799999999813735,
+          "score": 1,
+          "missedCount": 0
+        }
+      ],
+      "id": 144
+    },
+    {
+      "timestamp": 1796884892595,
+      "mode": "tempo",
+      "sourceKind": "words",
+      "sourceTitle": "Cadence · Pulse & Holds",
+      "keyName": "Rhythm Pulse",
+      "pattern": "cadence",
+      "staff": "treble",
+      "range": "5key",
+      "keyPool": "locked",
+      "hintsUsed": false,
+      "trainingMode": true,
+      "bpm": 60,
+      "nativeBpm": 100,
+      "wBeat": 0.75,
+      "wTargetBefore": 0,
+      "wTargetAfter": 0,
+      "scoreRun": 0.775965185630227,
+      "pitchAccuracy": 1,
+      "rhythmAccuracy": 0.775965185630227,
+      "holdAccuracy": 0.663779264214047,
+      "shortReleasesCount": 11,
+      "meanDeltaMs": -30.3541666668995,
+      "jitterMs": 36.334865936688054,
+      "medianLatencyMs": 0,
+      "npm": 45,
+      "eps": 0.75,
+      "totalNotes": 24,
+      "matchedNotes": 24,
+      "missedNotes": 0,
+      "extraNotes": 6,
+      "adaptiveAction": "manual",
+      "eventDetails": [
+        {
+          "eventIndex": 0,
+          "beatPos": 0,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -104.90000000037253,
+          "score": 0.8459539663444358,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 1,
+          "beatPos": 1,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -115,
+          "score": 0.80725,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 2,
+          "beatPos": 2,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -54,
+          "score": 0.7186538461538461,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 3,
+          "beatPos": 4,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -58,
+          "score": 0.714076923076923,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 4,
+          "beatPos": 6,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -32.90000000037253,
+          "score": 0.9154615384615384,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 5,
+          "beatPos": 7,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -22.90000000037253,
+          "score": 0.9186923076923077,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 6,
+          "beatPos": 8,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -27,
+          "score": 0.9063076923076923,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 7,
+          "beatPos": 9,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -25.90000000037253,
+          "score": 0.9154615384615384,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 8,
+          "beatPos": 10,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -8.900000000372529,
+          "score": 0.7700769230769231,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 9,
+          "beatPos": 12,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -4.900000000372529,
+          "score": 0.9267692307692308,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 10,
+          "beatPos": 13,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 43.09999999962747,
+          "score": 0.9057692307692308,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 11,
+          "beatPos": 14,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -26.90000000037253,
+          "score": 0.785423076923077,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 12,
+          "beatPos": 16,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -79.90000000037253,
+          "score": 0.7734329687486177,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 13,
+          "beatPos": 18,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -54.90000000037253,
+          "score": 0.9558461538461538,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 14,
+          "beatPos": 19,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -10,
+          "score": 0.9531538461538461,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 15,
+          "beatPos": 20,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 12,
+          "score": 0.9741538461538461,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 16,
+          "beatPos": 22,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -0.900000000372529,
+          "score": 0.9127692307692308,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 17,
+          "beatPos": 23,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -20.90000000037253,
+          "score": 0.9046923076923077,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 18,
+          "beatPos": 24,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -18,
+          "score": 0.9127692307692308,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 19,
+          "beatPos": 25,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -45.90000000037253,
+          "score": 0.9063076923076923,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 20,
+          "beatPos": 26,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -52,
+          "score": 0.7687307692307692,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 21,
+          "beatPos": 28,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -38.90000000037253,
+          "score": 0.8072307692307692,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 22,
+          "beatPos": 30,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -9,
+          "score": 0.952076923076923,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 23,
+          "beatPos": 31,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 28.09999999962747,
+          "score": 1,
+          "missedCount": 0
+        }
+      ],
+      "id": 145
+    },
+    {
+      "timestamp": 1796923793086,
+      "mode": "tempo",
+      "sourceKind": "words",
+      "sourceTitle": "Words · Notes in C Major",
+      "keyName": "C Major",
+      "pattern": "notes",
+      "staff": "treble",
+      "range": "5key",
+      "keyPool": "locked",
+      "hintsUsed": false,
+      "trainingMode": true,
+      "roadmapStepId": "p1-l3-homerow-tempo",
+      "bpm": 60,
+      "nativeBpm": 100,
+      "wBeat": 1,
+      "wTargetBefore": 0,
+      "wTargetAfter": 0,
+      "scoreRun": 0.060191171422795696,
+      "pitchAccuracy": 0.15625,
+      "rhythmAccuracy": 0.4416997446674375,
+      "holdAccuracy": 0.5236923076923077,
+      "shortReleasesCount": 4,
+      "meanDeltaMs": 18.91999999731779,
+      "jitterMs": 153.82502267220957,
+      "medianLatencyMs": 0,
+      "npm": 9.375,
+      "eps": 1,
+      "totalNotes": 32,
+      "matchedNotes": 5,
+      "missedNotes": 27,
+      "extraNotes": 29,
+      "adaptiveAction": "manual",
+      "eventDetails": [
+        {
+          "eventIndex": 0,
+          "beatPos": 0,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 1,
+          "beatPos": 1,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 2,
+          "beatPos": 2,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 3,
+          "beatPos": 3,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 4,
+          "beatPos": 4,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 5,
+          "beatPos": 5,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 6,
+          "beatPos": 6,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 7,
+          "beatPos": 7,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 8,
+          "beatPos": 8,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 9,
+          "beatPos": 9,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 10,
+          "beatPos": 10,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 11,
+          "beatPos": 11,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -231.70000000298023,
+          "score": 0.21143564902733514,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 12,
+          "beatPos": 12,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -48.70000000298023,
+          "score": 0.7593076923076924,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 13,
+          "beatPos": 13,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 14,
+          "beatPos": 14,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 15,
+          "beatPos": 15,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 158.29999999701977,
+          "score": 0.5097556730886061,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 16,
+          "beatPos": 16,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 196.39999999850988,
+          "score": 0.3453135336594431,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 17,
+          "beatPos": 17,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 18,
+          "beatPos": 18,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 19,
+          "beatPos": 19,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 20,
+          "beatPos": 20,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 21,
+          "beatPos": 21,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 22,
+          "beatPos": 22,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 23,
+          "beatPos": 23,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 24,
+          "beatPos": 24,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 25,
+          "beatPos": 25,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 26,
+          "beatPos": 26,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 27,
+          "beatPos": 27,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 28,
+          "beatPos": 28,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 29,
+          "beatPos": 29,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 20.299999997019768,
+          "score": 0.9730769230769231,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 30,
+          "beatPos": 30,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 31,
+          "beatPos": 31,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        }
+      ],
+      "id": 146
+    },
+    {
+      "timestamp": 1796923833558,
+      "mode": "tempo",
+      "sourceKind": "words",
+      "sourceTitle": "Words · Notes in C Major",
+      "keyName": "C Major",
+      "pattern": "notes",
+      "staff": "treble",
+      "range": "5key",
+      "keyPool": "locked",
+      "hintsUsed": false,
+      "trainingMode": true,
+      "roadmapStepId": "p1-l3-homerow-tempo",
+      "bpm": 60,
+      "nativeBpm": 100,
+      "wBeat": 1,
+      "wTargetBefore": 0,
+      "wTargetAfter": 0,
+      "scoreRun": 0.8733407557058613,
+      "pitchAccuracy": 1,
+      "rhythmAccuracy": 0.8733407557058613,
+      "holdAccuracy": 0.9768734491315136,
+      "shortReleasesCount": 0,
+      "meanDeltaMs": -75.67187500116415,
+      "jitterMs": 61.40063229723283,
+      "medianLatencyMs": 0,
+      "npm": 60,
+      "eps": 1,
+      "totalNotes": 32,
+      "matchedNotes": 32,
+      "missedNotes": 0,
+      "extraNotes": 0,
+      "adaptiveAction": "manual",
+      "eventDetails": [
+        {
+          "eventIndex": 0,
+          "beatPos": 0,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -37,
+          "score": 0.9881538461538462,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 1,
+          "beatPos": 1,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -3.100000001490116,
+          "score": 0.979,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 2,
+          "beatPos": 2,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 43.899999998509884,
+          "score": 0.9364615384615385,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 3,
+          "beatPos": 3,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 19.899999998509884,
+          "score": 0.9369999999999999,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 4,
+          "beatPos": 4,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -20.100000001490116,
+          "score": 0.9725384615384616,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 5,
+          "beatPos": 5,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -77.10000000149012,
+          "score": 0.9901562499930151,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 6,
+          "beatPos": 6,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -156.10000000149012,
+          "score": 0.6198437499930152,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 7,
+          "beatPos": 7,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -147.10000000149012,
+          "score": 0.6620312499930151,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 8,
+          "beatPos": 8,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -176.10000000149012,
+          "score": 0.5260937499930152,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 9,
+          "beatPos": 9,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": -174.10000000149012,
+          "score": 0.5337387740314992,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 10,
+          "beatPos": 10,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -168.10000000149012,
+          "score": 0.563593749993015,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 11,
+          "beatPos": 11,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -121.10000000149012,
+          "score": 0.7830620432622534,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 12,
+          "beatPos": 12,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -40,
+          "score": 0.9757692307692307,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 13,
+          "beatPos": 13,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": -93.10000000149012,
+          "score": 0.915156249993015,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 14,
+          "beatPos": 14,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -123.10000000149012,
+          "score": 0.774531249993015,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 15,
+          "beatPos": 15,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -144.10000000149012,
+          "score": 0.6760937499930151,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 16,
+          "beatPos": 16,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 33.899999998509884,
+          "score": 0.9644615384615385,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 17,
+          "beatPos": 17,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": -69.10000000149012,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 18,
+          "beatPos": 18,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -82.10000000149012,
+          "score": 0.9667187499930151,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 19,
+          "beatPos": 19,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -111.10000000149012,
+          "score": 0.8307812499930151,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 20,
+          "beatPos": 20,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -159.10000000149012,
+          "score": 0.6057812499930151,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 21,
+          "beatPos": 21,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -94,
+          "score": 0.9109375,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 22,
+          "beatPos": 22,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -105.10000000149012,
+          "score": 0.8589062499930151,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 23,
+          "beatPos": 23,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -78,
+          "score": 0.9859375,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 24,
+          "beatPos": 24,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -74.10000000149012,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 25,
+          "beatPos": 25,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -63,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 26,
+          "beatPos": 26,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -63.100000001490116,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 27,
+          "beatPos": 27,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -19,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 28,
+          "beatPos": 28,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -31,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 29,
+          "beatPos": 29,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 5.899999998509884,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 30,
+          "beatPos": 30,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -19.100000001490116,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 31,
+          "beatPos": 31,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -77.10000000149012,
+          "score": 0.9901562499930151,
+          "missedCount": 0
+        }
+      ],
+      "id": 147
+    },
+    {
+      "timestamp": 1796923873529,
+      "mode": "tempo",
+      "sourceKind": "words",
+      "sourceTitle": "Words · Notes in C Major",
+      "keyName": "C Major",
+      "pattern": "notes",
+      "staff": "treble",
+      "range": "5key",
+      "keyPool": "locked",
+      "hintsUsed": false,
+      "trainingMode": true,
+      "roadmapStepId": "p1-l3-homerow-tempo",
+      "bpm": 60,
+      "nativeBpm": 100,
+      "wBeat": 1,
+      "wTargetBefore": 0,
+      "wTargetAfter": 0,
+      "scoreRun": 0.7138461538526015,
+      "pitchAccuracy": 0.96875,
+      "rhythmAccuracy": 0.7425403225873519,
+      "holdAccuracy": 1,
+      "shortReleasesCount": 0,
+      "meanDeltaMs": -126.46774193380148,
+      "jitterMs": 35.332269697770116,
+      "medianLatencyMs": 0,
+      "npm": 58.125,
+      "eps": 1,
+      "totalNotes": 32,
+      "matchedNotes": 31,
+      "missedNotes": 1,
+      "extraNotes": 1,
+      "adaptiveAction": "manual",
+      "eventDetails": [
+        {
+          "eventIndex": 0,
+          "beatPos": 0,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": -47.899999998509884,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 1,
+          "beatPos": 1,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -63.899999998509884,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 2,
+          "beatPos": 2,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -117.89999999850988,
+          "score": 0.7989062500069849,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 3,
+          "beatPos": 3,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -101.89999999850988,
+          "score": 0.873906250006985,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 4,
+          "beatPos": 4,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -125.89999999850988,
+          "score": 0.7614062500069849,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 5,
+          "beatPos": 5,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -133.89999999850988,
+          "score": 0.7239062500069849,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 6,
+          "beatPos": 6,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -89.89999999850988,
+          "score": 0.9301562500069849,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 7,
+          "beatPos": 7,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -52.899999998509884,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 8,
+          "beatPos": 8,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -66.79999999701977,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 9,
+          "beatPos": 9,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -111.89999999850988,
+          "score": 0.827031250006985,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 10,
+          "beatPos": 10,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -130.89999999850988,
+          "score": 0.7379687500069849,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 11,
+          "beatPos": 11,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -131.89999999850988,
+          "score": 0.733281250006985,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 12,
+          "beatPos": 12,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -135.89999999850988,
+          "score": 0.7145312500069849,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 13,
+          "beatPos": 13,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": -140.79999999701977,
+          "score": 0.6915625000139698,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 14,
+          "beatPos": 14,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -121.89999999850988,
+          "score": 0.780156250006985,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 15,
+          "beatPos": 15,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -131.89999999850988,
+          "score": 0.733281250006985,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 16,
+          "beatPos": 16,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -139.89999999850988,
+          "score": 0.6957812500069849,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 17,
+          "beatPos": 17,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -174.89999999850988,
+          "score": 0.5317187500069849,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 18,
+          "beatPos": 18,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -122.79999999701977,
+          "score": 0.7759375000139699,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 19,
+          "beatPos": 19,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -130.89999999850988,
+          "score": 0.7379687500069849,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 20,
+          "beatPos": 20,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -116.89999999850988,
+          "score": 0.803593750006985,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 21,
+          "beatPos": 21,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -119.89999999850988,
+          "score": 0.7895312500069849,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 22,
+          "beatPos": 22,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -123.89999999850988,
+          "score": 0.7707812500069849,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 23,
+          "beatPos": 23,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": -176.89999999850988,
+          "score": 0.522343750006985,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 24,
+          "beatPos": 24,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -194.89999999850988,
+          "score": 0.4379687500069849,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 25,
+          "beatPos": 25,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -143.89999999850988,
+          "score": 0.6770312500069849,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 26,
+          "beatPos": 26,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -132.89999999850988,
+          "score": 0.7285937500069849,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 27,
+          "beatPos": 27,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -132.89999999850988,
+          "score": 0.7285937500069849,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 28,
+          "beatPos": 28,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -140.89999999850988,
+          "score": 0.6910937500069849,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 29,
+          "beatPos": 29,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -166.89999999850988,
+          "score": 0.569218750006985,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 30,
+          "beatPos": 30,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -195.79999999701977,
+          "score": 0.4337500000139698,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 31,
+          "beatPos": 31,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        }
+      ],
+      "id": 148
+    },
+    {
+      "timestamp": 1796924037279,
+      "mode": "tempo",
+      "sourceKind": "words",
+      "sourceTitle": "Words · Notes in C Major",
+      "keyName": "C Major",
+      "pattern": "notes",
+      "staff": "treble",
+      "range": "5key",
+      "keyPool": "locked",
+      "hintsUsed": false,
+      "trainingMode": true,
+      "roadmapStepId": "p1-l3-homerow-tempo",
+      "bpm": 60,
+      "nativeBpm": 100,
+      "wBeat": 1,
+      "wTargetBefore": 0,
+      "wTargetAfter": 0,
+      "scoreRun": 0.007630461165048545,
+      "pitchAccuracy": 0.03125,
+      "rhythmAccuracy": 0.2977966308593751,
+      "holdAccuracy": 1,
+      "shortReleasesCount": 0,
+      "meanDeltaMs": -204.5,
+      "jitterMs": 0,
+      "medianLatencyMs": 0,
+      "npm": 1.875,
+      "eps": 1,
+      "totalNotes": 32,
+      "matchedNotes": 1,
+      "missedNotes": 31,
+      "extraNotes": 39,
+      "adaptiveAction": "manual",
+      "eventDetails": [
+        {
+          "eventIndex": 0,
+          "beatPos": 0,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 1,
+          "beatPos": 1,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 2,
+          "beatPos": 2,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 3,
+          "beatPos": 3,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 4,
+          "beatPos": 4,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 5,
+          "beatPos": 5,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 6,
+          "beatPos": 6,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 7,
+          "beatPos": 7,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 8,
+          "beatPos": 8,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 9,
+          "beatPos": 9,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -204.5,
+          "score": 0.3929687500000001,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 10,
+          "beatPos": 10,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 11,
+          "beatPos": 11,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 12,
+          "beatPos": 12,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 13,
+          "beatPos": 13,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 14,
+          "beatPos": 14,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 15,
+          "beatPos": 15,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 16,
+          "beatPos": 16,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 17,
+          "beatPos": 17,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 18,
+          "beatPos": 18,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 19,
+          "beatPos": 19,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 20,
+          "beatPos": 20,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 21,
+          "beatPos": 21,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 22,
+          "beatPos": 22,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 23,
+          "beatPos": 23,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 24,
+          "beatPos": 24,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 25,
+          "beatPos": 25,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 26,
+          "beatPos": 26,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 27,
+          "beatPos": 27,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 28,
+          "beatPos": 28,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 29,
+          "beatPos": 29,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 30,
+          "beatPos": 30,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 31,
+          "beatPos": 31,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        }
+      ],
+      "id": 149
+    },
+    {
+      "timestamp": 1796924102653,
+      "mode": "tempo",
+      "sourceKind": "words",
+      "sourceTitle": "Words · Notes in C Major",
+      "keyName": "C Major",
+      "pattern": "notes",
+      "staff": "treble",
+      "range": "5key",
+      "keyPool": "locked",
+      "hintsUsed": false,
+      "trainingMode": true,
+      "roadmapStepId": "p1-l3-homerow-tempo",
+      "bpm": 60,
+      "nativeBpm": 100,
+      "wBeat": 1,
+      "wTargetBefore": 0,
+      "wTargetAfter": 0,
+      "scoreRun": 0.8409536872129755,
+      "pitchAccuracy": 0.90625,
+      "rhythmAccuracy": 0.9486782233847886,
+      "holdAccuracy": 0.982912087912088,
+      "shortReleasesCount": 0,
+      "meanDeltaMs": -0.6206896546585806,
+      "jitterMs": 57.49018734442898,
+      "medianLatencyMs": 0,
+      "npm": 54.375,
+      "eps": 1,
+      "totalNotes": 32,
+      "matchedNotes": 29,
+      "missedNotes": 3,
+      "extraNotes": 3,
+      "adaptiveAction": "manual",
+      "eventDetails": [
+        {
+          "eventIndex": 0,
+          "beatPos": 0,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": 70,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 1,
+          "beatPos": 1,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -19,
+          "score": 0.9978461538461538,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 2,
+          "beatPos": 2,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -92.89999999850988,
+          "score": 0.9160937500069849,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 3,
+          "beatPos": 3,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": -173,
+          "score": 0.5406249999999999,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 4,
+          "beatPos": 4,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 5,
+          "beatPos": 5,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 6,
+          "beatPos": 6,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": null,
+          "score": 0,
+          "missedCount": 1
+        },
+        {
+          "eventIndex": 7,
+          "beatPos": 7,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -14.899999998509884,
+          "score": 0.9709230769230769,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 8,
+          "beatPos": 8,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": 22,
+          "score": 0.9703846153846154,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 9,
+          "beatPos": 9,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 13,
+          "score": 0.9951538461538462,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 10,
+          "beatPos": 10,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 41.100000001490116,
+          "score": 0.9730769230769231,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 11,
+          "beatPos": 11,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 29,
+          "score": 0.9687692307692308,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 12,
+          "beatPos": 12,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -23,
+          "score": 0.9849230769230769,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 13,
+          "beatPos": 13,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -48.899999998509884,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 14,
+          "beatPos": 14,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -40,
+          "score": 0.9989230769230769,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 15,
+          "beatPos": 15,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -70.89999999850988,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 16,
+          "beatPos": 16,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": -70.89999999850988,
+          "score": 0.9843846153846154,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 17,
+          "beatPos": 17,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -65,
+          "score": 0.9973076923076923,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 18,
+          "beatPos": 18,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -40,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 19,
+          "beatPos": 19,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": -10,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 20,
+          "beatPos": 20,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": 2,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 21,
+          "beatPos": 21,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 52,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 22,
+          "beatPos": 22,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 30.100000001490116,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 23,
+          "beatPos": 23,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": 46.100000001490116,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 24,
+          "beatPos": 24,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 4,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 25,
+          "beatPos": 25,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 83.10000000149012,
+          "score": 0.9532249639353867,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 26,
+          "beatPos": 26,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 15,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 27,
+          "beatPos": 27,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": 32.100000001490116,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 28,
+          "beatPos": 28,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": 21,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 29,
+          "beatPos": 29,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 33,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 30,
+          "beatPos": 30,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": 92,
+          "score": 0.9203125,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 31,
+          "beatPos": 31,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 65,
+          "score": 1,
+          "missedCount": 0
+        }
+      ],
+      "id": 150
+    },
+    {
+      "timestamp": 1796924144319,
+      "mode": "tempo",
+      "sourceKind": "words",
+      "sourceTitle": "Words · Notes in C Major",
+      "keyName": "C Major",
+      "pattern": "notes",
+      "staff": "treble",
+      "range": "5key",
+      "keyPool": "locked",
+      "hintsUsed": false,
+      "trainingMode": true,
+      "roadmapStepId": "p1-l3-homerow-tempo",
+      "bpm": 60,
+      "nativeBpm": 100,
+      "wBeat": 1,
+      "wTargetBefore": 0,
+      "wTargetAfter": 0,
+      "scoreRun": 0.9947991255996533,
+      "pitchAccuracy": 1,
+      "rhythmAccuracy": 0.9947991255996533,
+      "holdAccuracy": 0.9952853598014888,
+      "shortReleasesCount": 0,
+      "meanDeltaMs": -4.23124999506399,
+      "jitterMs": 37.80412872201321,
+      "medianLatencyMs": 0,
+      "npm": 60,
+      "eps": 1,
+      "totalNotes": 32,
+      "matchedNotes": 32,
+      "missedNotes": 0,
+      "extraNotes": 0,
+      "adaptiveAction": "manual",
+      "eventDetails": [
+        {
+          "eventIndex": 0,
+          "beatPos": 0,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": 0.8000000044703484,
+          "score": 0.9935384615384616,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 1,
+          "beatPos": 1,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -24.19999999552965,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 2,
+          "beatPos": 2,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -31.099999994039536,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 3,
+          "beatPos": 3,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 1.8000000044703484,
+          "score": 0.9967692307692307,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 4,
+          "beatPos": 4,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 5.800000004470348,
+          "score": 0.9671538461538461,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 5,
+          "beatPos": 5,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -37.19999999552965,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 6,
+          "beatPos": 6,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -40.19999999552965,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 7,
+          "beatPos": 7,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -46.099999994039536,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 8,
+          "beatPos": 8,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -19.099999994039536,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 9,
+          "beatPos": 9,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -5.0999999940395355,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 10,
+          "beatPos": 10,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": 3.8000000044703484,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 11,
+          "beatPos": 11,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -4.199999995529652,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 12,
+          "beatPos": 12,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 27.80000000447035,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 13,
+          "beatPos": 13,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 47.900000005960464,
+          "score": 0.9935384615384616,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 14,
+          "beatPos": 14,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 36.80000000447035,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 15,
+          "beatPos": 15,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": 8.800000004470348,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 16,
+          "beatPos": 16,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": 9.900000005960464,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 17,
+          "beatPos": 17,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -32.099999994039536,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 18,
+          "beatPos": 18,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -18.19999999552965,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 19,
+          "beatPos": 19,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -47.099999994039536,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 20,
+          "beatPos": 20,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -33.19999999552965,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 21,
+          "beatPos": 21,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -38.19999999552965,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 22,
+          "beatPos": 22,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -35.19999999552965,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 23,
+          "beatPos": 23,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -63.19999999552965,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 24,
+          "beatPos": 24,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -34.19999999552965,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 25,
+          "beatPos": 25,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -37.19999999552965,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 26,
+          "beatPos": 26,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -9.099999994039536,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 27,
+          "beatPos": 27,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 18.80000000447035,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 28,
+          "beatPos": 28,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 78.80000000447035,
+          "score": 0.9800720192098595,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 29,
+          "beatPos": 29,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": 95.80000000447035,
+          "score": 0.9024999999790453,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 30,
+          "beatPos": 30,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": 67.80000000447035,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 31,
+          "beatPos": 31,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 14.900000005960464,
+          "score": 1,
+          "missedCount": 0
+        }
+      ],
+      "id": 151
+    },
+    {
+      "timestamp": 1796924221263,
+      "mode": "tempo",
+      "sourceKind": "words",
+      "sourceTitle": "Words · Notes in C Major",
+      "keyName": "C Major",
+      "pattern": "notes",
+      "staff": "treble",
+      "range": "5key",
+      "keyPool": "locked",
+      "hintsUsed": false,
+      "trainingMode": true,
+      "roadmapStepId": "p1-l3-homerow-tempo",
+      "bpm": 60,
+      "nativeBpm": 100,
+      "wBeat": 1,
+      "wTargetBefore": 0,
+      "wTargetAfter": 0,
+      "scoreRun": 0.9997812500000001,
+      "pitchAccuracy": 1,
+      "rhythmAccuracy": 0.9997812500000001,
+      "holdAccuracy": 0.9993548387096775,
+      "shortReleasesCount": 0,
+      "meanDeltaMs": -1.1687499964609742,
+      "jitterMs": 35.06046952675525,
+      "medianLatencyMs": 0,
+      "npm": 60,
+      "eps": 1,
+      "totalNotes": 32,
+      "matchedNotes": 32,
+      "missedNotes": 0,
+      "extraNotes": 0,
+      "adaptiveAction": "manual",
+      "eventDetails": [
+        {
+          "eventIndex": 0,
+          "beatPos": 0,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -47.79999999701977,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 1,
+          "beatPos": 1,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -3.6999999955296516,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 2,
+          "beatPos": 2,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 69.20000000298023,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 3,
+          "beatPos": 3,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": 42.20000000298023,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 4,
+          "beatPos": 4,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 63.30000000447035,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 5,
+          "beatPos": 5,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": -14.699999995529652,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 6,
+          "beatPos": 6,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -32.69999999552965,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 7,
+          "beatPos": 7,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 14.200000002980232,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 8,
+          "beatPos": 8,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 40.30000000447035,
+          "score": 0.993,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 9,
+          "beatPos": 9,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -16.69999999552965,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 10,
+          "beatPos": 10,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": -24.799999997019768,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 11,
+          "beatPos": 11,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -57.79999999701977,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 12,
+          "beatPos": 12,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": -73.79999999701977,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 13,
+          "beatPos": 13,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -32.69999999552965,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 14,
+          "beatPos": 14,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -1.6999999955296516,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 15,
+          "beatPos": 15,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": -15.799999997019768,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 16,
+          "beatPos": 16,
+          "pitches": [
+            60
+          ],
+          "meanDeltaMs": 2.2000000029802322,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 17,
+          "beatPos": 17,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": -0.7999999970197678,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 18,
+          "beatPos": 18,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 30.30000000447035,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 19,
+          "beatPos": 19,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 24.200000002980232,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 20,
+          "beatPos": 20,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 42.20000000298023,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 21,
+          "beatPos": 21,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": 38.20000000298023,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 22,
+          "beatPos": 22,
+          "pitches": [
+            65
+          ],
+          "meanDeltaMs": 31.200000002980232,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 23,
+          "beatPos": 23,
+          "pitches": [
+            62
+          ],
+          "meanDeltaMs": 8.300000004470348,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 24,
+          "beatPos": 24,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -32.69999999552965,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 25,
+          "beatPos": 25,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 4.200000002980232,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 26,
+          "beatPos": 26,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 11.200000002980232,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 27,
+          "beatPos": 27,
+          "pitches": [
+            64
+          ],
+          "meanDeltaMs": -31.69999999552965,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 28,
+          "beatPos": 28,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -54.79999999701977,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 29,
+          "beatPos": 29,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": -33.79999999701977,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 30,
+          "beatPos": 30,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 2.2000000029802322,
+          "score": 1,
+          "missedCount": 0
+        },
+        {
+          "eventIndex": 31,
+          "beatPos": 31,
+          "pitches": [
+            67
+          ],
+          "meanDeltaMs": 15.200000002980232,
+          "score": 1,
+          "missedCount": 0
+        }
+      ],
+      "id": 152
     }
   ],
   "waitLogs": [
@@ -74343,7 +78550,7 @@
   "preferences": {
     "settings": {
       "wTarget": 1.7,
-      "targetBpm": 100,
+      "targetBpm": 60,
       "lockOriginalTempo": true,
       "manualOverdrive": true,
       "autoScale": true,

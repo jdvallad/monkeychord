@@ -234,6 +234,7 @@ class AudioEngine {
   private heldMidiNotes = new Set<number>();
   private stateListeners = new Set<(state: AudioContextStateKind) => void>();
   private trackedSamplerSources: TrackedSamplerSource[] = [];
+  private trackedMetroStops: Array<(nowSec: number) => void> = [];
   private salamanderBufferCache = new Map<number, CachedSalamanderSample>();
   private nativeSamplerBus: GainNode | null = null;
   private hasScheduledSynth = false;
@@ -593,6 +594,16 @@ class AudioEngine {
       // Ignore autoplay blocks on non-gesture calls (e.g. Web MIDI input)
     }
 
+    // On a cold WebAudio resume, currentTime can briefly sit at 0 until the OS
+    // audio callback primes its first buffer. Wait up to 60ms so callers anchoring
+    // performance.now() to currentTime lock onto an advancing audio stream.
+    const raw = this.getRawAudioContext();
+    if (Tone.getContext().state === 'running' && raw && raw.currentTime === 0) {
+      for (let i = 0; i < 4 && raw.currentTime === 0; i++) {
+        await new Promise<void>((resolve) => window.setTimeout(resolve, 15));
+      }
+    }
+
     this.notifyState();
     return Tone.getContext().state === 'running';
   }
@@ -678,6 +689,15 @@ class AudioEngine {
       }
     }
     this.trackedSamplerSources = [];
+
+    for (const stopClick of this.trackedMetroStops) {
+      try {
+        stopClick(rawNow);
+      } catch {
+        // ignore already-stopped oscillator errors
+      }
+    }
+    this.trackedMetroStops = [];
 
     this.releaseAll();
 
@@ -962,14 +982,95 @@ class AudioEngine {
     );
   }
 
+  public createPerfToAudioConverter(): (targetPerfMs: number) => number {
+    this.ensureGraph();
+    let anchorAudioSec = this.getRawAudioContext()?.currentTime ?? this.getAudioTime();
+    let anchorPerfMs = performance.now();
+
+    return (targetPerfMs: number): number => {
+      const rawNow = this.getRawAudioContext()?.currentTime ?? this.getAudioTime();
+      const perfNow = performance.now();
+      const actualAudioElapsed = rawNow - anchorAudioSec;
+      const expectedPerfElapsed = (perfNow - anchorPerfMs) / 1000;
+      // Only re-anchor on major suspend/resume gaps (> 350ms) so transient JS/quantum
+      // hitches never shift subsequent metronome beats away from TempoModeEngine.t0Ms.
+      if (Math.abs(actualAudioElapsed - expectedPerfElapsed) > 0.35) {
+        anchorAudioSec = rawNow;
+        anchorPerfMs = perfNow;
+      }
+      return anchorAudioSec + (targetPerfMs - anchorPerfMs) / 1000;
+    };
+  }
+
   public scheduleClickAtAudioSec(audioTimeSec: number, isDownbeat: boolean): void {
     this.ensureGraph();
-    if (!this.metroHigh || !this.metroLow) return;
-    const rawNow = this.getRawAudioContext()?.currentTime;
+    const rawCtx = this.getRawAudioContext() as
+      | (AudioContext & {
+          createOscillator?: () => OscillatorNode;
+        })
+      | null;
+    const rawNow = rawCtx?.currentTime;
     const nowSec = typeof rawNow === 'number' ? rawNow : this.getAudioTime();
     if (audioTimeSec < nowSec - 0.03) return;
-    this.hasScheduledMetro = true;
     const safeWhen = Math.max(nowSec + 0.002, audioTimeSec);
+
+    if (
+      rawCtx &&
+      typeof rawCtx.createOscillator === 'function' &&
+      typeof rawCtx.createGain === 'function' &&
+      rawCtx.destination
+    ) {
+      try {
+        const osc = rawCtx.createOscillator();
+        const gain = rawCtx.createGain();
+        const durSec = isDownbeat ? 0.048 : 0.04;
+        const peakGain = isDownbeat ? 0.36 : 0.22;
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(isDownbeat ? 1046.5 : 783.99, safeWhen);
+        gain.gain.setValueAtTime(0, safeWhen);
+        gain.gain.linearRampToValueAtTime(peakGain, safeWhen + 0.002);
+        gain.gain.exponentialRampToValueAtTime(0.0001, safeWhen + durSec);
+        osc.connect(gain);
+        gain.connect(rawCtx.destination);
+        osc.start(safeWhen);
+        osc.stop(safeWhen + durSec + 0.005);
+        const stopEntry = (stopNowSec: number) => {
+          if (safeWhen > stopNowSec + 0.002) {
+            try {
+              osc.disconnect();
+              gain.disconnect();
+            } catch {
+              // ignore disconnect errors
+            }
+          }
+          try {
+            osc.stop(Math.max(0, stopNowSec));
+          } catch {
+            // ignore stopped osc errors
+          }
+        };
+        this.trackedMetroStops.push(stopEntry);
+        if (this.trackedMetroStops.length > 64) {
+          this.trackedMetroStops = this.trackedMetroStops.slice(-32);
+        }
+        osc.onended = () => {
+          const idx = this.trackedMetroStops.indexOf(stopEntry);
+          if (idx >= 0) this.trackedMetroStops.splice(idx, 1);
+          try {
+            osc.disconnect();
+            gain.disconnect();
+          } catch {
+            // ignore
+          }
+        };
+        return;
+      } catch {
+        // Fallback to Tone.Synth below if native OscillatorNode fails
+      }
+    }
+
+    if (!this.metroHigh || !this.metroLow) return;
+    this.hasScheduledMetro = true;
     if (isDownbeat) {
       this.metroHigh.triggerAttackRelease('C6', 0.04, safeWhen, 0.85);
     } else {
@@ -977,7 +1078,15 @@ class AudioEngine {
     }
   }
 
-  public scheduleClickAtPerfMs(targetPerfMs: number, isDownbeat: boolean): void {
+  public scheduleClickAtPerfMs(
+    targetPerfMs: number,
+    isDownbeat: boolean,
+    perfToAudio?: (perfMs: number) => number
+  ): void {
+    if (perfToAudio) {
+      this.scheduleClickAtAudioSec(perfToAudio(targetPerfMs), isDownbeat);
+      return;
+    }
     const rawNow = this.getRawAudioContext()?.currentTime;
     const baseNow = typeof rawNow === 'number' ? rawNow : this.getAudioTime();
     const deltaSec = Math.max(0.002, (targetPerfMs - performance.now()) / 1000);
